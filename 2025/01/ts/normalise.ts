@@ -1,0 +1,5 @@
+import { RING } from "./types.ts";
+
+export function normalise(amount: number, ring = RING): number {
+  return ((amount % ring) + ring) % ring;
+}
