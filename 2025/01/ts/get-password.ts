@@ -7,8 +7,10 @@ export function getPassword(input: string): number {
 
   for (const line of input.trim().split(/\r?\n/)) {
     if (!line) continue;
-    position = moveDial(position, parseLine(line));
-    if (position === 0) password++;
+    const result = moveDial(position, parseLine(line));
+
+    position = result.position;
+    password += result.zeroCrossings;
   }
 
   return password;

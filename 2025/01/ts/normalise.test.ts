@@ -1,7 +1,7 @@
 import { describe, it } from "@std/testing/bdd";
 import { assertEquals } from "@std/assert/equals";
 
-import { RING } from "./types.ts";
+import { RING } from "./constants.ts";
 import { normalise } from "./normalise.ts";
 
 describe("normalise", () => {

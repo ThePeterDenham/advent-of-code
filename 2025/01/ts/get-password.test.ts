@@ -18,11 +18,11 @@ describe("getPassword", () => {
     },
     {
       input: "L50\nR100",
-      expected: 1,
+      expected: 2,
     },
   ];
 
-  for (let { input, expected } of cases) {
+  for (const { input, expected } of cases) {
     it(`should return ${expected} when input is "${input}"`, () => {
       assertEquals(getPassword(input), expected);
     });
