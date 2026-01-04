@@ -2,3 +2,4 @@
 **/report/
 .DS_Store
 *.zip
+**/cover.out
