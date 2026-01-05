@@ -1,5 +1,6 @@
 import { describe, it } from "@std/testing/bdd";
 import { assertEquals } from "@std/assert/equals";
+import { RING, START } from "./constants.ts";
 import { getPassword } from "./get-password.ts";
 
 describe("getPassword", () => {
@@ -24,7 +25,7 @@ describe("getPassword", () => {
 
   for (const { input, expected } of cases) {
     it(`should return ${expected} when input is "${input}"`, () => {
-      assertEquals(getPassword(input), expected);
+      assertEquals(getPassword(input, START, RING), expected);
     });
   }
 });
