@@ -52,7 +52,7 @@ func TestMoveDial_ValidCases(t *testing.T) {
 
 	for _, tc := range cases {
 		name := fmt.Sprintf(
-			"should return =%d when direction is %c and amount %d",
+			"should return =%d when direction is %c and amount is %d",
 			tc.position,
 			tc.step.Direction,
 			tc.step.Amount,
